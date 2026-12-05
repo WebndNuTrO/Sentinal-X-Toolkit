@@ -3,7 +3,7 @@
 SentinelX is a security toolkit for authorized analysis. It combines browser-based tools, a Flask API, and persistent investigation workspaces. PostgreSQL is used for accounts and investigations; stateless tools can run without it.
 
 - **Live application:** [sentinel-x-toolkit.vercel.app](https://sentinel-x-toolkit.vercel.app)
-- **Repository:** [ShadowM300/Sentinel-X-Toolkit](https://github.com/ShadowM300/Sentinel-X-Toolkit)
+- **Repository:** [WebndNuTrO/Sentinal-X-Toolkit](https://github.com/WebndNuTrO/Sentinal-X-Toolkit.git)
 
 ## Features
 
